@@ -1,0 +1,7 @@
+Test Case 1
+Favorite Food: Pizza
+Favorite Color: Blue
+
+Test Case 2
+Favorite Food: Burger
+Favorite Color: Black
